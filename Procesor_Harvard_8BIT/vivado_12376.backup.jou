@@ -1,0 +1,76 @@
+#-----------------------------------------------------------
+# Vivado v2023.2 (64-bit)
+# SW Build 4029153 on Fri Oct 13 20:14:34 MDT 2023
+# IP Build 4028589 on Sat Oct 14 00:45:43 MDT 2023
+# SharedData Build 4025554 on Tue Oct 10 17:18:54 MDT 2023
+# Start of session at: Sat Jun  1 09:56:02 2024
+# Process ID: 12376
+# Current directory: C:/Users/dorcu/Desktop/UD2
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent13112 C:\Users\dorcu\Desktop\UD2\UD2.xpr
+# Log file: C:/Users/dorcu/Desktop/UD2/vivado.log
+# Journal file: C:/Users/dorcu/Desktop/UD2\vivado.jou
+# Running On: DESKTOP-FGAM01E, OS: Windows, CPU Frequency: 3800 MHz, CPU Physical cores: 16, Host memory: 34278 MB
+#-----------------------------------------------------------
+start_guioopen_project C:/Users/dorcu/Desktop/UD2/UD2.xprupdate_compile_order -fileset sources_1
+synth_design -top UC -part xc7a35tcpg236-1 -lint 
+synth_design -rtl -rtl_skip_mlo -name rtl_1
+set_property SOURCE_SET sources_1 [get_filesets sim_1]
+close [ open C:/Users/dorcu/Desktop/UD2/UD2.srcs/sim_1/new/TB_UC.v w ]
+add_files -fileset sim_1 C:/Users/dorcu/Desktop/UD2/UD2.srcs/sim_1/new/TB_UC.v
+update_compile_order -fileset sim_1
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top TB_UC [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode All [current_project]
+update_compile_order -fileset sim_1
+update_compile_order -fileset sim_1
+update_compile_order -fileset sim_1
+launch_simulation
+source TB_UC.tcl
+close_sim
+launch_simulation
+source TB_UC.tcl
+close_sim
+launch_simulation
+source TB_UC.tcl
+close_sim
+launch_simulation
+source TB_UC.tcl
+close [ open C:/Users/dorcu/Desktop/UD2/UD2.srcs/sources_1/new/uP.v w ]
+add_files C:/Users/dorcu/Desktop/UD2/UD2.srcs/sources_1/new/uP.v
+update_compile_order -fileset sources_1
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top uP [current_fileset]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode All [current_project]
+update_compile_order -fileset sources_1
+synth_design -top uP -part xc7a35tcpg236-1 -lint 
+update_compile_order -fileset sources_1
+synth_design -top uP -part xc7a35tcpg236-1 -lint 
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top uP [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode All [current_project]
+update_compile_order -fileset sim_1
+refresh_design
+synth_design -top uP -part xc7a35tcpg236-1 -lint 
+synth_design -top uP -part xc7a35tcpg236-1 -lint 
+refresh_design
+set_property SOURCE_SET sources_1 [get_filesets sim_1]
+close [ open C:/Users/dorcu/Desktop/UD2/UD2.srcs/sim_1/new/TB_uP.v w ]
+add_files -fileset sim_1 C:/Users/dorcu/Desktop/UD2/UD2.srcs/sim_1/new/TB_uP.v
+update_compile_order -fileset sim_1
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top TB_uP [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode All [current_project]
+update_compile_order -fileset sim_1
+launch_simulation
+close_sim

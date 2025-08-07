@@ -1,0 +1,46 @@
+#-----------------------------------------------------------
+# Vivado v2023.2 (64-bit)
+# SW Build 4029153 on Fri Oct 13 20:14:34 MDT 2023
+# IP Build 4028589 on Sat Oct 14 00:45:43 MDT 2023
+# SharedData Build 4025554 on Tue Oct 10 17:18:54 MDT 2023
+# Start of session at: Sat Jun  1 12:19:47 2024
+# Process ID: 13124
+# Current directory: C:/Users/dorcu/Desktop/UD2
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent13096 C:\Users\dorcu\Desktop\UD2\UD2.xpr
+# Log file: C:/Users/dorcu/Desktop/UD2/vivado.log
+# Journal file: C:/Users/dorcu/Desktop/UD2\vivado.jou
+# Running On: DESKTOP-FGAM01E, OS: Windows, CPU Frequency: 3800 MHz, CPU Physical cores: 16, Host memory: 34278 MB
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/dorcu/Desktop/UD2/UD2.xpr
+update_compile_order -fileset sources_1
+launch_simulation
+source TB_uP.tcl
+close_sim
+launch_simulation
+source TB_uP.tcl
+close_sim
+launch_simulation
+source TB_uP.tcl
+synth_design -rtl -rtl_skip_mlo -name rtl_1
+refresh_design
+close_sim
+launch_simulation
+source TB_uP.tcl
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top UD_tb2 [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode All [current_project]
+update_compile_order -fileset sim_1
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top UD2 [current_fileset]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode All [current_project]
+update_compile_order -fileset sources_1
+launch_simulation
+launch_simulation
+launch_simulation
+close_sim

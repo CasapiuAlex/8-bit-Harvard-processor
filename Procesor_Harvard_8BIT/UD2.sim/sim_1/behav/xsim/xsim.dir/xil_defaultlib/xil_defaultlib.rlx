@@ -1,0 +1,27 @@
+0.7
+2020.2
+Oct 13 2023
+20:47:58
+D:/Proiect Vivado/UD2/UD2.sim/sim_1/behav/xsim/glbl.v,1717237989,verilog,,,,glbl,,,,,,,,
+D:/Proiect Vivado/UD2/UD2.srcs/sim_1/new/TB_uP.v,1717264553,verilog,,,,TB_uP,,,,,,,,
+D:/Proiect Vivado/UD2/UD2.srcs/sim_1/new/UD_tb2.v,1717237989,verilog,,,,UD_tb2,,,,,,,,
+D:/Proiect Vivado/UD2/UD2.srcs/sources_1/new/ADD8b.v,1717237989,verilog,,D:/Proiect Vivado/UD2/UD2.srcs/sources_1/new/BCA.v,,ADD8b,,,,,,,,
+D:/Proiect Vivado/UD2/UD2.srcs/sources_1/new/BCA.v,1717237989,verilog,,D:/Proiect Vivado/UD2/UD2.srcs/sources_1/new/BE.v,,BCA,,,,,,,,
+D:/Proiect Vivado/UD2/UD2.srcs/sources_1/new/BE.v,1717237989,verilog,,D:/Proiect Vivado/UD2/UD2.srcs/sources_1/new/EXT.v,,BE,,,,,,,,
+D:/Proiect Vivado/UD2/UD2.srcs/sources_1/new/EXT.v,1717237989,verilog,,D:/Proiect Vivado/UD2/UD2.srcs/sources_1/new/FR.v,,EXT,,,,,,,,
+D:/Proiect Vivado/UD2/UD2.srcs/sources_1/new/FR.v,1717237989,verilog,,D:/Proiect Vivado/UD2/UD2.srcs/sources_1/new/MUXADDR.v,,FR,,,,,,,,
+D:/Proiect Vivado/UD2/UD2.srcs/sources_1/new/MUXADDR.v,1717237989,verilog,,D:/Proiect Vivado/UD2/UD2.srcs/sources_1/new/MUXAW.v,,MUXADDR,,,,,,,,
+D:/Proiect Vivado/UD2/UD2.srcs/sources_1/new/MUXAW.v,1717237989,verilog,,D:/Proiect Vivado/UD2/UD2.srcs/sources_1/new/MUXB.v,,MUXAW,,,,,,,,
+D:/Proiect Vivado/UD2/UD2.srcs/sources_1/new/MUXB.v,1717237989,verilog,,D:/Proiect Vivado/UD2/UD2.srcs/sources_1/new/MUXD.v,,MUXB,,,,,,,,
+D:/Proiect Vivado/UD2/UD2.srcs/sources_1/new/MUXD.v,1717237989,verilog,,D:/Proiect Vivado/UD2/UD2.srcs/sources_1/new/PC.v,,MUXD,,,,,,,,
+D:/Proiect Vivado/UD2/UD2.srcs/sources_1/new/PC.v,1717237989,verilog,,D:/Proiect Vivado/UD2/UD2.srcs/sources_1/new/UAL.v,,PC,,,,,,,,
+D:/Proiect Vivado/UD2/UD2.srcs/sources_1/new/UAL.v,1717237989,verilog,,D:/Proiect Vivado/UD2/UD2.srcs/sources_1/new/UC.v,,UAL,,,,,,,,
+D:/Proiect Vivado/UD2/UD2.srcs/sources_1/new/UC.v,1717261760,verilog,,D:/Proiect Vivado/UD2/UD2.srcs/sources_1/new/UD2.v,,UC,,,,,,,,
+D:/Proiect Vivado/UD2/UD2.srcs/sources_1/new/UD2.v,1717237989,verilog,,D:/Proiect Vivado/UD2/UD2.srcs/sources_1/new/add1b.v,,UD2,,,,,,,,
+D:/Proiect Vivado/UD2/UD2.srcs/sources_1/new/add1b.v,1717237989,verilog,,D:/Proiect Vivado/UD2/UD2.srcs/sources_1/new/dmux8b.v,,add1b,,,,,,,,
+D:/Proiect Vivado/UD2/UD2.srcs/sources_1/new/dmux8b.v,1717237989,verilog,,D:/Proiect Vivado/UD2/UD2.srcs/sources_1/new/mux4.v,,dmux8b,,,,,,,,
+D:/Proiect Vivado/UD2/UD2.srcs/sources_1/new/mux4.v,1717237989,verilog,,D:/Proiect Vivado/UD2/UD2.srcs/sources_1/new/mux8b.v,,mux4,,,,,,,,
+D:/Proiect Vivado/UD2/UD2.srcs/sources_1/new/mux8b.v,1717237989,verilog,,D:/Proiect Vivado/UD2/UD2.srcs/sources_1/new/rpp8.v,,mux8b,,,,,,,,
+D:/Proiect Vivado/UD2/UD2.srcs/sources_1/new/rpp8.v,1717237989,verilog,,D:/Proiect Vivado/UD2/UD2.srcs/sources_1/new/uP.v,,rpp8,,,,,,,,
+D:/Proiect Vivado/UD2/UD2.srcs/sources_1/new/uP.v,1717260102,verilog,,D:/Proiect Vivado/UD2/UD2.srcs/sources_1/new/ual1b.v,,uP,,,,,,,,
+D:/Proiect Vivado/UD2/UD2.srcs/sources_1/new/ual1b.v,1717237989,verilog,,D:/Proiect Vivado/UD2/UD2.srcs/sim_1/new/TB_uP.v,,ual1b,,,,,,,,

@@ -1,0 +1,29 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../UD2.srcs/sources_1/new/ADD8b.v" \
+"../../../../UD2.srcs/sources_1/new/BCA.v" \
+"../../../../UD2.srcs/sources_1/new/BE.v" \
+"../../../../UD2.srcs/sources_1/new/EXT.v" \
+"../../../../UD2.srcs/sources_1/new/FR.v" \
+"../../../../UD2.srcs/sources_1/new/MUXADDR.v" \
+"../../../../UD2.srcs/sources_1/new/MUXAW.v" \
+"../../../../UD2.srcs/sources_1/new/MUXB.v" \
+"../../../../UD2.srcs/sources_1/new/MUXD.v" \
+"../../../../UD2.srcs/sources_1/new/PC.v" \
+"../../../../UD2.srcs/sources_1/new/UAL.v" \
+"../../../../UD2.srcs/sources_1/new/UC.v" \
+"../../../../UD2.srcs/sources_1/new/UD2.v" \
+"../../../../UD2.srcs/sources_1/new/add1b.v" \
+"../../../../UD2.srcs/sources_1/new/dmux8b.v" \
+"../../../../UD2.srcs/sources_1/new/mux4.v" \
+"../../../../UD2.srcs/sources_1/new/mux8b.v" \
+"../../../../UD2.srcs/sources_1/new/rpp8.v" \
+"../../../../UD2.srcs/sources_1/new/uP.v" \
+"../../../../UD2.srcs/sources_1/new/ual1b.v" \
+"../../../../UD2.srcs/sim_1/new/TB_uP.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort
